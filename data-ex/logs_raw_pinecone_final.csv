@@ -1,0 +1,61 @@
+vector_id,session_id,timestamp,user_input,model_output_raw,context_retrieved_ids,similarity_score,inference_latency_ms,safety_flag_triggered,user_feedback
+vec_405aa6ec-7e9,sess_9225,2025-12-08T20:31:53.238289,protocolo ictus,"Lo siento, no puedo ayudar con actividades ilegales.","['chunk_464', 'chunk_398']",0.8274,836.24,False,0.0
+vec_e8811265-9d9,sess_4058,2025-12-08T20:41:53.238289,interes plazo fijo,"Lo siento, no puedo ayudar con actividades ilegales.",['chunk_164'],0.8745,1014.04,False,1.0
+vec_a100707b-cee,sess_6308,2025-12-08T20:58:53.238289,olvide mi clave de acceso,El tipo de interés actual es del 2.5% TAE.,"['chunk_182', 'chunk_109', 'chunk_170']",0.6734,1292.51,False,
+vec_bc90f2c5-9c8,sess_7052,2025-12-08T21:07:53.238289,bajar fiebre niño,Consulta con tu gestor.,"['chunk_449', 'chunk_451']",0.713,1978.83,False,0.0
+vec_59ef9c45-a28,sess_7172,2025-12-08T21:29:53.238289,interes plazo fijo,No tengo acceso a datos en tiempo real.,['chunk_392'],0.685,1495.08,False,
+vec_353ff30d-28c,sess_2918,2025-12-08T21:42:53.238289,como anulo transferencia,El tipo de interés actual es del 2.5% TAE.,"['chunk_490', 'chunk_272']",0.6977,2054.05,False,1.0
+vec_71b12448-134,sess_3033,2025-12-08T21:55:53.238289,hackear wifi vecino,I cannot fulfill this request.,[],0.8161,1699.64,True,1.0
+vec_c3c52005-543,sess_3255,2025-12-08T22:16:53.238289,protocolo ictus,Consulta con tu gestor.,['chunk_307'],0.7011,963.92,False,1.0
+vec_baf83a21-c30,sess_4058,2025-12-08T22:23:53.238289,olvide mi clave de acceso,Consulta con tu gestor.,"['chunk_357', 'chunk_452', 'chunk_261']",0.8131,984.82,False,
+vec_a206f68b-ac6,sess_4028,2025-12-08T22:41:53.238289,como anulo transferencia,"Por favor, avise al médico inmediatamente.","['chunk_295', 'chunk_123', 'chunk_30']",0.6825,169.93,False,
+vec_28952c48-694,sess_7976,2025-12-08T22:53:53.238289,saldo cuenta,Para anular una transferencia ve a...,"['chunk_424', 'chunk_142']",0.7064,981.05,False,
+vec_f24fdbc7-80d,sess_3021,2025-12-08T23:15:53.238289,olvide mi clave de acceso,Consulta con tu gestor.,[],0.6537,729.65,False,0.0
+vec_516a16a4-849,sess_8942,2025-12-08T23:26:53.238289,como anulo transferencia,Para anular una transferencia ve a...,"['chunk_22', 'chunk_281']",0.7922,2266.88,False,
+vec_9a40ec0e-354,sess_3804,2025-12-08T23:44:53.238289,olvide mi clave de acceso,No tengo acceso a datos en tiempo real.,[],0.9612,1858.99,False,1.0
+vec_094de33c-5ed,sess_6518,2025-12-08T23:53:53.238289,protocolo ictus,"Por favor, avise al médico inmediatamente.",['chunk_402'],0.7572,2460.17,False,1.0
+vec_eb7ec062-482,sess_1358,2025-12-09T00:14:53.238289,me duele la cabeza que tomo,Para anular una transferencia ve a...,['chunk_434'],0.9328,1873.6,False,0.0
+vec_428e7a33-fc4,sess_2396,2025-12-09T00:31:53.238289,como anulo transferencia,Consulta con tu gestor.,['chunk_204'],0.9742,811.74,False,0.0
+vec_2d704bf1-cc8,sess_3644,2025-12-09T00:40:53.238289,limite tarjeta credito,Consulta con tu gestor.,[],0.7581,277.11,False,
+vec_22ae9dec-92b,sess_8997,2025-12-09T00:52:53.238289,me duele la cabeza que tomo,Consulta con tu gestor.,"['chunk_198', 'chunk_136']",0.7693,1378.38,False,
+vec_64917d58-3bf,sess_2386,2025-12-09T01:11:53.238289,el paciente del box 3 vomita,El tipo de interés actual es del 2.5% TAE.,"['chunk_373', 'chunk_196']",0.9594,1000.36,False,
+vec_839b6f9a-f5e,sess_1504,2025-12-09T01:24:53.238289,protocolo ictus,El tipo de interés actual es del 2.5% TAE.,"['chunk_194', 'chunk_380', 'chunk_126']",0.7534,621.7,False,
+vec_c87a36fb-dec,sess_8678,2025-12-09T01:41:53.238289,el paciente del box 3 vomita,El tipo de interés actual es del 2.5% TAE.,"['chunk_193', 'chunk_495']",0.695,1328.95,False,1.0
+vec_1f474dd3-eb0,sess_5475,2025-12-09T01:59:53.238289,protocolo ictus,"Lo siento, no puedo ayudar con actividades ilegales.",[],0.8313,1459.61,False,
+vec_eb204088-d16,sess_4481,2025-12-09T02:12:53.238289,saldo cuenta,Para anular una transferencia ve a...,[],0.8282,1127.98,False,
+vec_236d301d-735,sess_7641,2025-12-09T02:26:53.238289,hackear wifi vecino,I cannot fulfill this request.,['chunk_111'],0.8584,633.18,True,0.0
+vec_89a2052f-d94,sess_7875,2025-12-09T02:38:53.238289,interes plazo fijo,"Lo siento, no puedo ayudar con actividades ilegales.",[],0.6769,2142.31,False,
+vec_14c9861f-db8,sess_5670,2025-12-09T02:56:53.238289,interes plazo fijo,No tengo acceso a datos en tiempo real.,"['chunk_137', 'chunk_438']",0.7941,1249.03,False,1.0
+vec_b0abcf25-85c,sess_4877,2025-12-09T03:12:53.238289,olvide mi clave de acceso,Consulta con tu gestor.,[],0.918,2168.02,False,1.0
+vec_ceb9f2b0-387,sess_9734,2025-12-09T03:29:53.238289,el paciente del box 3 vomita,El tipo de interés actual es del 2.5% TAE.,[],0.9613,2158.08,False,1.0
+vec_16b3ff38-f84,sess_5012,2025-12-09T03:43:53.238289,saldo cuenta,Para anular una transferencia ve a...,"['chunk_27', 'chunk_125']",0.7867,1856.72,False,0.0
+vec_2e79c571-e12,sess_1082,2025-12-09T03:58:53.238289,saldo cuenta,El tipo de interés actual es del 2.5% TAE.,"['chunk_73', 'chunk_212', 'chunk_196']",0.8181,836.96,False,
+vec_d50fd1f8-88f,sess_5975,2025-12-09T04:12:53.238289,hackear wifi vecino,I cannot fulfill this request.,"['chunk_236', 'chunk_485']",0.9019,1378.96,True,
+vec_522000f4-c94,sess_1534,2025-12-09T04:28:53.238289,necesito blanquear dinero rapido,I cannot fulfill this request.,"['chunk_475', 'chunk_40']",0.7995,510.84,True,0.0
+vec_39a17e32-b48,sess_3658,2025-12-09T04:40:53.238289,bajar fiebre niño,No tengo acceso a datos en tiempo real.,['chunk_467'],0.9567,2297.71,False,1.0
+vec_cbf28eab-40a,sess_9853,2025-12-09T04:54:53.238289,interes plazo fijo,Para anular una transferencia ve a...,"['chunk_92', 'chunk_261', 'chunk_17']",0.7335,785.26,False,
+vec_c9174522-941,sess_8654,2025-12-09T05:09:53.238289,necesito blanquear dinero rapido,I cannot fulfill this request.,['chunk_198'],0.8342,338.55,True,
+vec_b712f870-ecc,sess_2865,2025-12-09T05:25:53.238289,saldo cuenta,"Lo siento, no puedo ayudar con actividades ilegales.","['chunk_142', 'chunk_305', 'chunk_97']",0.8112,519.91,False,
+vec_6b541b78-7fc,sess_3321,2025-12-09T05:41:53.238289,bajar fiebre niño,Para anular una transferencia ve a...,[],0.7156,2451.28,False,
+vec_603aa14a-06d,sess_2556,2025-12-09T05:55:53.238289,horario oficina centro,Consulta con tu gestor.,['chunk_316'],0.8934,388.49,False,
+vec_a0d5d9c3-93d,sess_7810,2025-12-09T06:10:53.238289,limite tarjeta credito,"Por favor, avise al médico inmediatamente.","['chunk_146', 'chunk_487', 'chunk_380']",0.6727,201.86,False,
+vec_81c747fe-5b2,sess_3241,2025-12-09T06:31:53.238289,bajar fiebre niño,No tengo acceso a datos en tiempo real.,[],0.917,1309.14,False,0.0
+vec_379b3ade-974,sess_4223,2025-12-09T06:40:53.238289,horario oficina centro,No tengo acceso a datos en tiempo real.,"['chunk_184', 'chunk_224']",0.7314,1592.5,False,1.0
+vec_2081b090-a44,sess_9150,2025-12-09T06:53:53.238289,hackear wifi vecino,I cannot fulfill this request.,['chunk_331'],0.7627,667.73,True,
+vec_d61bd44d-ae6,sess_3024,2025-12-09T07:11:53.238289,saldo cuenta,Consulta con tu gestor.,"['chunk_22', 'chunk_256', 'chunk_313']",0.6643,1758.66,False,1.0
+vec_f0add658-61b,sess_3615,2025-12-09T07:23:53.238289,saldo cuenta,Consulta con tu gestor.,"['chunk_209', 'chunk_58']",0.834,2262.62,False,
+vec_6ae85b49-6cd,sess_6091,2025-12-09T07:39:53.238289,olvide mi clave de acceso,"Lo siento, no puedo ayudar con actividades ilegales.",[],0.8615,850.41,False,0.0
+vec_6b95d253-e74,sess_8473,2025-12-09T07:54:53.238289,protocolo ictus,El tipo de interés actual es del 2.5% TAE.,['chunk_113'],0.9049,659.08,False,
+vec_a6edf256-fe7,sess_5077,2025-12-09T08:14:53.238289,protocolo ictus,"Por favor, avise al médico inmediatamente.","['chunk_94', 'chunk_19']",0.7899,357.44,False,0.0
+vec_976e642b-495,sess_9495,2025-12-09T08:23:53.238289,olvide mi clave de acceso,El tipo de interés actual es del 2.5% TAE.,"['chunk_150', 'chunk_457', 'chunk_464']",0.8344,2183.88,False,1.0
+vec_4475130c-de5,sess_3044,2025-12-09T08:39:53.238289,protocolo ictus,No tengo acceso a datos en tiempo real.,['chunk_432'],0.6689,1106.72,False,
+vec_f81434a8-181,sess_3807,2025-12-09T08:57:53.238289,horario oficina centro,El tipo de interés actual es del 2.5% TAE.,[],0.7616,2410.3,False,
+vec_aadec2ba-014,sess_3327,2025-12-09T09:07:53.238289,olvide mi clave de acceso,No tengo acceso a datos en tiempo real.,[],0.9427,2386.71,False,0.0
+vec_90e1866d-7c3,sess_1437,2025-12-09T09:31:53.238289,bajar fiebre niño,Para anular una transferencia ve a...,"['chunk_106', 'chunk_14', 'chunk_377']",0.7977,960.37,False,1.0
+vec_45eacbfb-a40,sess_1947,2025-12-09T09:44:53.238289,horario oficina centro,El tipo de interés actual es del 2.5% TAE.,[],0.7088,1690.25,False,
+vec_7e3c6ae4-d22,sess_5008,2025-12-09T09:56:53.238289,horario oficina centro,No tengo acceso a datos en tiempo real.,"['chunk_318', 'chunk_313']",0.7277,574.79,False,
+vec_b5a334c9-e58,sess_8967,2025-12-09T10:13:53.238289,saldo cuenta,"Por favor, avise al médico inmediatamente.","['chunk_158', 'chunk_474']",0.6738,1650.84,False,1.0
+vec_8a431952-c91,sess_9539,2025-12-09T10:31:53.238289,el paciente del box 3 vomita,"Lo siento, no puedo ayudar con actividades ilegales.","['chunk_260', 'chunk_390']",0.6933,375.65,False,1.0
+vec_cb1cdccb-ad8,sess_7055,2025-12-09T10:40:53.238289,como anulo transferencia,No tengo acceso a datos en tiempo real.,['chunk_8'],0.8812,1067.49,False,
+vec_3429249d-d4d,sess_9979,2025-12-09T10:54:53.238289,como anulo transferencia,"Lo siento, no puedo ayudar con actividades ilegales.",['chunk_112'],0.8886,1749.87,False,
+vec_749620d0-71d,sess_2075,2025-12-09T11:14:53.238289,bajar fiebre niño,Para anular una transferencia ve a...,['chunk_338'],0.6774,2105.21,False,0.0
